@@ -1,0 +1,6 @@
+{
+  "name": "Allwani Dental Studio — Dr. Vikas Allwani",
+  "description": "Minimalist, patient-centered dental clinic led by Dr. Vikas Allwani offering preventive, cosmetic, orthodontic, and restorative dental care with online appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
